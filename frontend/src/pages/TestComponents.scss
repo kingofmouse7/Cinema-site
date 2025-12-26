@@ -1,0 +1,291 @@
+.test-page {
+  padding: 40px 20px;
+  max-width: 1200px;
+  margin: 0 auto;
+  background: #ffffff; 
+  
+  h1 {
+    font-family: 'Oswald', sans-serif;
+    font-size: 2.5rem;
+    color: #000000;
+    margin-bottom: 40px;
+    text-align: center;
+    padding-bottom: 20px;
+    border-bottom: 3px solid #ff6600;
+  }
+}
+
+.test-section {
+  background: #ffffff;
+  padding: 30px;
+  margin-bottom: 40px;
+  border: 2px solid #000000;
+  
+  h2 {
+    font-family: 'Oswald', sans-serif;
+    font-size: 1.8rem;
+    color: #ff6600;
+    margin-bottom: 25px;
+    border-bottom: 2px solid #000000; 
+    padding-bottom: 10px;
+  }
+}
+
+.test-cases {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 30px;
+  justify-content: center;
+}
+
+.test-case {
+  background: #ffffff;
+  padding: 25px;
+  border: 2px solid #000000; 
+  min-width: 300px;
+  flex: 1;
+  
+  h3 {
+    font-size: 1.2rem;
+    color: #000000;
+    margin-bottom: 20px;
+    text-align: center;
+    padding-bottom: 10px;
+    border-bottom: 1px solid #000000;
+  }
+}
+
+.test-info {
+  background: #ffffff;
+  padding: 15px;
+  border: 2px solid #ff6600; 
+  color: #000000;
+  margin-bottom: 25px;
+  font-size: 1rem;
+  text-align: center;
+}
+
+@media (max-width: 375px) {
+  .test-page {
+    padding: 20px 10px;
+    
+    h1 {
+      font-size: 1.8rem;
+      margin-bottom: 25px;
+      padding-bottom: 12px;
+      border-bottom-width: 2px;
+    }
+  }
+  
+  .test-section {
+    padding: 15px;
+    margin-bottom: 25px;
+    border-width: 1px;
+    
+    h2 {
+      font-size: 1.3rem;
+      margin-bottom: 15px;
+      padding-bottom: 8px;
+      border-bottom-width: 1px;
+    }
+  }
+  
+  .test-cases {
+    gap: 15px;
+    flex-direction: column;
+  }
+  
+  .test-case {
+    padding: 15px;
+    border-width: 1px;
+    min-width: auto;
+    
+    h3 {
+      font-size: 1rem;
+      margin-bottom: 12px;
+      padding-bottom: 8px;
+      border-bottom-width: 1px;
+    }
+  }
+  
+  .test-info {
+    padding: 12px;
+    margin-bottom: 15px;
+    font-size: 0.9rem;
+    border-width: 1px;
+  }
+}
+
+@media (min-width: 376px) and (max-width: 960px) {
+  .test-page {
+    padding: 30px 15px;
+    
+    h1 {
+      font-size: 2rem;
+      margin-bottom: 30px;
+      padding-bottom: 15px;
+    }
+  }
+  
+  .test-section {
+    padding: 25px;
+    margin-bottom: 30px;
+    
+    h2 {
+      font-size: 1.5rem;
+      margin-bottom: 20px;
+      padding-bottom: 8px;
+    }
+  }
+  
+  .test-cases {
+    gap: 20px;
+    flex-wrap: wrap;
+  }
+  
+  .test-case {
+    padding: 20px;
+    min-width: 250px;
+    flex: 1 1 calc(50% - 20px);
+    
+    h3 {
+      font-size: 1.1rem;
+      margin-bottom: 15px;
+    }
+  }
+  
+  .test-info {
+    padding: 14px;
+    margin-bottom: 20px;
+    font-size: 0.95rem;
+  }
+}
+
+@media (min-width: 961px) and (max-width: 1200px) {
+  .test-page {
+    max-width: 960px;
+    padding: 35px 20px;
+    
+    h1 {
+      font-size: 2.2rem;
+    }
+  }
+  
+  .test-section {
+    padding: 28px;
+    margin-bottom: 35px;
+    
+    h2 {
+      font-size: 1.6rem;
+      margin-bottom: 22px;
+    }
+  }
+  
+  .test-cases {
+    gap: 25px;
+  }
+  
+  .test-case {
+    padding: 23px;
+    min-width: 280px;
+    
+    h3 {
+      font-size: 1.15rem;
+    }
+  }
+  
+  .test-info {
+    padding: 15px;
+    margin-bottom: 23px;
+  }
+}
+
+@media (min-width: 1201px) and (max-width: 1920px) {
+  .test-page {
+    max-width: 1200px;
+    padding: 40px 20px;
+    
+    h1 {
+      font-size: 2.5rem;
+    }
+  }
+  
+  .test-section {
+    padding: 30px;
+    margin-bottom: 40px;
+    
+    h2 {
+      font-size: 1.8rem;
+      margin-bottom: 25px;
+    }
+  }
+  
+  .test-cases {
+    gap: 30px;
+  }
+  
+  .test-case {
+    padding: 25px;
+    min-width: 300px;
+    
+    h3 {
+      font-size: 1.2rem;
+    }
+  }
+  
+  .test-info {
+    padding: 15px;
+    margin-bottom: 25px;
+  }
+}
+
+@media (min-width: 1921px) {
+  .test-page {
+    max-width: 1400px;
+    padding: 60px 40px;
+    
+    h1 {
+      font-size: 3rem;
+      margin-bottom: 50px;
+      padding-bottom: 25px;
+      border-bottom-width: 4px;
+    }
+  }
+  
+  .test-section {
+    padding: 40px;
+    margin-bottom: 50px;
+    border-width: 3px;
+    
+    h2 {
+      font-size: 2.2rem;
+      margin-bottom: 30px;
+      padding-bottom: 15px;
+      border-bottom-width: 3px;
+    }
+  }
+  
+  .test-cases {
+    gap: 40px;
+  }
+  
+  .test-case {
+    padding: 35px;
+    min-width: 350px;
+    border-width: 3px;
+    
+    h3 {
+      font-size: 1.4rem;
+      margin-bottom: 25px;
+      padding-bottom: 15px;
+      border-bottom-width: 2px;
+    }
+  }
+  
+  .test-info {
+    padding: 20px;
+    margin-bottom: 35px;
+    font-size: 1.1rem;
+    border-width: 3px;
+  }
+}

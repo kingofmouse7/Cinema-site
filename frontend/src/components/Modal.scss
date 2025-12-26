@@ -1,0 +1,283 @@
+.modal-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: rgba(0, 0, 0, 0.7); 
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 9999;
+  padding: 20px;
+}
+
+.modal-container {
+  background: #ffffff; 
+  border: 3px solid #000000; 
+  max-height: 90vh;
+  display: flex;
+  flex-direction: column;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+}
+
+.modal-small {
+  width: 400px;
+  max-width: 100%;
+}
+
+.modal-medium {
+  width: 600px;
+  max-width: 100%;
+}
+
+.modal-large {
+  width: 800px;
+  max-width: 100%;
+}
+
+.modal-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 30px;
+  border-bottom: 2px solid #000000; 
+  background: #ffffff; 
+  
+  .modal-title {
+    font-family: 'Oswald', sans-serif;
+    font-size: 1.5rem;
+    color: #000000; 
+    margin: 0;
+    padding-right: 10px;
+  }
+  
+  .modal-close-btn {
+    background: none;
+    border: 2px solid #000000; 
+    color: #000000; 
+    font-size: 1.2rem;
+    cursor: pointer;
+    padding: 5px;
+    width: 36px;
+    height: 36px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: all 0.3s ease;
+    
+    &:hover {
+      background: #ff6600;
+      color: #ffffff;
+      border-color: #ff6600;
+    }
+  }
+}
+
+.modal-content {
+  padding: 30px;
+  overflow-y: auto;
+  flex: 1;
+  background: #ffffff;
+}
+
+@media (max-width: 375px) {
+  .modal-overlay {
+    padding: 10px;
+  }
+  
+  .modal-container {
+    border-width: 2px;
+    max-height: 85vh;
+    max-width: 100%;
+  }
+  
+  .modal-small,
+  .modal-medium,
+  .modal-large {
+    width: 100%;
+    max-width: 100%;
+    max-height: 85vh;
+  }
+  
+  .modal-header {
+    padding: 12px 15px;
+    border-bottom-width: 1px;
+    
+    .modal-title {
+      font-size: 1.2rem;
+      padding-right: 5px;
+    }
+    
+    .modal-close-btn {
+      width: 30px;
+      height: 30px;
+      font-size: 1rem;
+      border-width: 1px;
+      padding: 3px;
+    }
+  }
+  
+  .modal-content {
+    padding: 15px;
+  }
+}
+
+@media (min-width: 376px) and (max-width: 960px) {
+  .modal-overlay {
+    padding: 15px;
+  }
+  
+  .modal-container {
+    max-height: 85vh;
+    max-width: 100%;
+  }
+  
+  .modal-small {
+    width: 350px;
+    max-width: 95%;
+  }
+  
+  .modal-medium {
+    width: 500px;
+    max-width: 95%;
+  }
+  
+  .modal-large {
+    width: 650px;
+    max-width: 95%;
+  }
+  
+  .modal-header {
+    padding: 15px 20px;
+    
+    .modal-title {
+      font-size: 1.3rem;
+    }
+    
+    .modal-close-btn {
+      width: 34px;
+      height: 34px;
+      font-size: 1.1rem;
+    }
+  }
+  
+  .modal-content {
+    padding: 20px;
+  }
+}
+
+@media (min-width: 961px) and (max-width: 1200px) {
+  .modal-overlay {
+    padding: 20px;
+  }
+  
+  .modal-small {
+    width: 380px;
+  }
+  
+  .modal-medium {
+    width: 550px;
+  }
+  
+  .modal-large {
+    width: 700px;
+  }
+  
+  .modal-header {
+    padding: 18px 25px;
+    
+    .modal-title {
+      font-size: 1.4rem;
+    }
+  }
+  
+  .modal-content {
+    padding: 25px;
+  }
+}
+
+@media (min-width: 1201px) and (max-width: 1920px) {
+  .modal-overlay {
+    padding: 20px;
+  }
+  
+  .modal-small {
+    width: 400px;
+  }
+  
+  .modal-medium {
+    width: 600px;
+  }
+  
+  .modal-large {
+    width: 800px;
+  }
+  
+  .modal-header {
+    padding: 20px 30px;
+    
+    .modal-title {
+      font-size: 1.5rem;
+    }
+    
+    .modal-close-btn {
+      width: 36px;
+      height: 36px;
+      font-size: 1.2rem;
+    }
+  }
+  
+  .modal-content {
+    padding: 30px;
+  }
+}
+
+@media (min-width: 1921px) {
+  .modal-overlay {
+    padding: 30px;
+  }
+  
+  .modal-container {
+    border-width: 4px;
+    max-height: 85vh;
+  }
+  
+  .modal-small {
+    width: 500px;
+  }
+  
+  .modal-medium {
+    width: 700px;
+  }
+  
+  .modal-large {
+    width: 900px;
+  }
+  
+  .modal-header {
+    padding: 25px 40px;
+    border-bottom-width: 3px;
+    
+    .modal-title {
+      font-size: 1.8rem;
+    }
+    
+    .modal-close-btn {
+      width: 42px;
+      height: 42px;
+      font-size: 1.4rem;
+      border-width: 3px;
+      padding: 6px;
+      
+      &:hover {
+        border-width: 3px;
+      }
+    }
+  }
+  
+  .modal-content {
+    padding: 40px;
+    font-size: 1.05rem;
+  }
+}
